@@ -1,0 +1,110 @@
+{
+  "livros": [
+    {
+      "codigo": 1,
+      "titulo": "Dom Quixote",
+      "autor": "Miguel de Cervantes",
+      "ano_publicacao": 1605,
+      "copias_total": 5,
+      "copias_disponiveis": 5
+    },
+    {
+      "codigo": 2,
+      "titulo": "Orgulho e Preconceito",
+      "autor": "Jane Austen",
+      "ano_publicacao": 1813,
+      "copias_total": 1,
+      "copias_disponiveis": 0
+    },
+    {
+      "codigo": 3,
+      "titulo": "Dom Casmurro",
+      "autor": "Machado de Assis",
+      "ano_publicacao": 1899,
+      "copias_total": 10,
+      "copias_disponiveis": 9
+    },
+    {
+      "codigo": 4,
+      "titulo": "O Pequeno Príncipe",
+      "autor": "Antoine de Saint-Exupéry",
+      "ano_publicacao": 1943,
+      "copias_total": 2,
+      "copias_disponiveis": 2
+    },
+    {
+      "codigo": 5,
+      "titulo": "O Senhor dos Anéis",
+      "autor": "J.R.R. Tolkien",
+      "ano_publicacao": 1954,
+      "copias_total": 6,
+      "copias_disponiveis": 6
+    },
+    {
+      "codigo": 6,
+      "titulo": "Harry Potter e a Pedra Filosofal",
+      "autor": "J.K. Rowling",
+      "ano_publicacao": 1997,
+      "copias_total": 8,
+      "copias_disponiveis": 8
+    }
+  ],
+  "usuarios": [
+    {
+      "codigo": 1,
+      "nome": "João Paulo Silva",
+      "identificacao": "0001",
+      "contato": "111111111"
+    },
+    {
+      "codigo": 2,
+      "nome": "Sabrina Rodrigues",
+      "identificacao": "0002",
+      "contato": "sabrina@email.com"
+    },
+    {
+      "codigo": 3,
+      "nome": "Julio Costa",
+      "identificacao": "0003",
+      "contato": "222223333"
+    },
+    {
+      "codigo": 4,
+      "nome": "Julia Fonseca",
+      "identificacao": "0004",
+      "contato": "555555555"
+    },
+    {
+      "codigo": 5,
+      "nome": "Will Santos",
+      "identificacao": "0005",
+      "contato": "wsantos@email.com"
+    },
+    {
+      "codigo": 6,
+      "nome": "Tulio Dias",
+      "identificacao": "0006",
+      "contato": "tulio01@email.com"
+    }
+  ],
+  "emprestimos": [
+    {
+      "livro_codigo": 2,
+      "usuario_codigo": 4,
+      "data_emprestimo": "2026-12-11",
+      "data_devolucao": null
+    },
+    {
+      "livro_codigo": 4,
+      "usuario_codigo": 6,
+      "data_emprestimo": "2026-12-11",
+      "data_devolucao": "2026-12-11"
+    },
+    {
+      "livro_codigo": 3,
+      "usuario_codigo": 3,
+      "data_emprestimo": "2026-12-11",
+      "data_devolucao": null
+    }
+  ]
+}
